@@ -32,6 +32,8 @@ The application in question will contain these features:
 ● Steam price history archives
 
 ● CustomTkinter Library
+
+● Pillow Library
 # Scrum Process
 This project follows Scrum practices using:
 
