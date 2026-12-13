@@ -37,7 +37,7 @@ The application in question will contain these features:
 
 ● Pillow Library - For Images
 
-● MatPlot Library For Creating Price History Charts.
+● MatPlot Library - For Creating Price History Charts.
 # Scrum Process
 This project follows Scrum practices using:
 
