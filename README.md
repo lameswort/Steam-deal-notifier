@@ -33,9 +33,11 @@ The application in question will contain these features:
 
 ● Steam price history archives
 
-● CustomTkinter Library
+● CustomTkinter Library - For UI Design
 
-● Pillow Library
+● Pillow Library - For Images
+
+● MatPlot Library For Creating Price History Charts.
 # Scrum Process
 This project follows Scrum practices using:
 
