@@ -12,17 +12,21 @@ The application will be of use to people who play games on PC or through the Ste
 
 The main appeal is for people who have large wishlists, but can be useful to anyone who wishlists games on Steam.
 # Key Features
-The application in question will contain these features:
+- Steam Wishlist integration: sign in to your steam ID to retrieve your steam wishlist
 
-● View and manage your Steam wishlist
+- Game info: displays artwork and current game prices are listed within the list.
 
-● Notifications on Steam sales
+- Price history: View up to 12 months of price history prices.
 
-● Timelines of sales
+- Sale notifications: receive an alert for when their are discounts
+# Requirements
+- Windows OS
 
-● Whether or not it is a good time to purchase based on price history
+- Internet connection
 
-● Sale frequency tracking to show how often games go on sale.
+- Steam API key
+
+- IsThereAnyDeal API key for price history
 # Technologies Used
 
 ● Python
