@@ -57,7 +57,7 @@ The main appeal is for people who have large wishlists, but can be useful to any
 
 ● Pillow Library - For Images
 
-● MatPlot Library - For Creating Price History Charts.
+● MatPlotLib library - For Creating Price History Charts.
 # Scrum Process
 This project follows Scrum practices using:
 
