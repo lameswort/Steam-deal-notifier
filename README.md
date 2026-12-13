@@ -29,6 +29,8 @@ The application in question will contain these features:
 
 ● Steam API
 
+● IsThereAnyDeal API
+
 ● Steam price history archives
 
 ● CustomTkinter Library
